@@ -1,109 +1,236 @@
 Harshal Dawande
 
-Product × Technology × Strategy × Growth
+Engineer by foundation. Builder by instinct. Operator by experience.
 
-I work at the intersection of product thinking, technology, business strategy, and marketing — connecting what can be built with what should be built, why it matters, and how it reaches the right people.
+I move between technology, business, design, and the people who make them matter.
 
-My approach is shaped by an engineering foundation, a designer's eye, a strategist's mindset, and a business development perspective.
+I'm interested in understanding how things work — not just technically, but commercially, socially, and structurally. How an idea becomes a product. How a product finds its market. How a business creates value. How systems grow, adapt, and eventually become something larger than their original intent.
 
-I enjoy moving between the big picture and the details: understanding markets and users, identifying opportunities, shaping product direction, translating ideas into technical solutions, and thinking through the path from development to adoption.
+My work has taken me through software, design, marketing, growth, business development, and entrepreneurship.
 
-I don't see technology, product, and business as separate functions. I see them as parts of the same system.
-
----
-
-What I Do
-
-Focus| Perspective
-Product & Innovation| Product discovery, problem framing, value propositions, feature prioritization, and user-centric thinking
-Technology & Engineering| Software development, technical feasibility, systems thinking, and emerging technologies
-Strategy & Marketing| Market research, positioning, brand strategy, go-to-market thinking, and growth
-Business Development| Lead qualification, discovery, partnerships, customer conversations, and commercial opportunities
-Design & Experience| UI/UX, visual communication, and making complex ideas intuitive
+I don't see these as separate identities. I see them as different ways of understanding and building things.
 
 ---
 
-Currently Exploring
-
-- Building and shaping technology-driven products
-- SaaS, AI-powered solutions, and digital platforms
-- Product strategy and the journey from idea to market
-- Go-to-market strategy, positioning, and demand generation
-- Business development and customer-led growth
-- The intersection of technology, entrepreneurship, and innovation
+""GitHub" (https://img.shields.io/badge/GitHub-Building%20%26%20Exploring-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/retxsh)
+""X" (https://img.shields.io/badge/X-Thoughts%20%26%20Observations-000000?style=for-the-badge&logo=x&logoColor=white)" (https://x.com/retxsh)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Work%20%26%20Connections-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/retxsh/)
 
 ---
 
-My Technical Toolkit
+The Way I See Things
 
-Technology is one of the ways I understand, validate, and execute ideas.
+I have never been particularly interested in staying inside one box.
 
-Development
+Engineering taught me to look at mechanisms, constraints, and systems. Design taught me to think about perception, experience, and communication. Marketing introduced me to markets, attention, positioning, and distribution. Sales brought me closer to people, their decisions, and the realities of creating commercial value.
 
-"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-"C" (https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+Entrepreneurship connects all of these.
 
-Web & Product Engineering
+The more I work across disciplines, the more I realise that most interesting problems don't respect professional boundaries.
 
-"Svelte" (https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-"SvelteKit" (https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-"React" (https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-"Node.js" (https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+A product can fail because of its technology, but it can also fail because nobody understands it.
 
-Tools & Design
+A business can have a great strategy and still struggle because its execution is weak.
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-"Figma" (https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+A technically elegant solution can be commercially irrelevant.
 
-My focus isn't on collecting tools. It's on understanding which tools, technologies, and systems are right for the problem.
+And sometimes, the biggest opportunity isn't to invent something entirely new — it's to connect existing things in a way nobody has considered.
+
+That is the kind of thinking I find interesting.
+
+I want to understand the system, find the leverage, and build something that matters.
+
+What I'm Building My Understanding Around
+
+Technology & Engineering
+
+My foundation is in Electronics Engineering, with experience and exploration across software development, web technologies, and digital products.
+
+I've worked with full-stack development, including Svelte and SvelteKit, and continue to explore software, AI, automation, and the possibilities created by emerging technology.
+
+I'm particularly interested in the transition from technical capability to practical utility.
+
+Not technology for the sake of technology, but technology that changes what people can do.
+
+Business, Growth & Distribution
+
+I've worked across marketing, growth, and digital business — exploring how products reach people, how brands communicate value, and how businesses create demand.
+
+My experience includes growth strategy, digital marketing, creative direction, social media, acquisition, positioning, and go-to-market execution.
+
+I find distribution especially interesting.
+
+The internet has made building increasingly accessible. But attention, trust, adoption, and sustainable growth remain difficult.
+
+Understanding that gap is where much of the real work happens.
+
+Sales & Commercial Thinking
+
+I'm currently working in Business Development and Inside Sales at AcceleratorX.
+
+This experience is teaching me to understand business from the other side of the product — through customer conversations, discovery, qualification, objections, relationships, and revenue.
+
+It's a useful reminder that businesses don't operate on ideas alone.
+
+They operate through people making decisions, allocating resources, solving problems, and exchanging value.
+
+Product & Design
+
+I enjoy thinking about how products are shaped — from the problem they solve to the experience they create and the way they are positioned.
+
+My design background spans graphic design, UI/UX, creative work, and visual communication.
+
+I see design as more than aesthetics.
+
+It's the ability to make something understandable, usable, coherent, and meaningful.
+
+Entrepreneurship
+
+I've spent time exploring ventures, working with teams, and thinking about the mechanics of building businesses.
+
+I'm interested in the entire process: identifying opportunities, understanding markets, shaping products, developing distribution, building teams, and creating systems that can operate beyond the founder's individual effort.
+
+I don't think entrepreneurship is simply about starting companies.
+
+It's about taking responsibility for turning uncertainty into something useful.
 
 ---
 
-Building & Thinking
+Things That Have Shaped Me
 
-I use GitHub as a space to explore ideas, build prototypes, develop technical understanding, and document the journey from concept to implementation.
+My journey has not been a straight line.
 
-My projects reflect an interest in:
+I've moved through engineering, design, student leadership, technology, marketing, sales, and entrepreneurial experiments. Each has contributed a different perspective.
 
-- Product-led problem solving
-- Technology-enabled business opportunities
-- SaaS and digital product development
-- Automation and AI-driven workflows
-- Practical engineering and systems design
+I've worked with teams, helped organise communities, contributed to creative and technical projects, and experienced the difference between having an idea and actually getting people to work toward it.
 
-Some projects begin as experiments. Others begin with a business problem. The common thread is curiosity about how ideas become useful products.
+My early involvement in student organisations, technical committees, and the National Service Scheme shaped my understanding of leadership and responsibility.
 
----
+My experience in theatre and performance, beginning with street plays at the age of 13, shaped another side of me — storytelling, expression, communication, and the ability to understand an audience.
 
-The Way I Think
+These experiences may appear unrelated.
 
-«Technology creates possibilities.
-Product gives those possibilities direction.
-Strategy connects them to the market.
-Marketing creates understanding and demand.
-Business development turns relationships and opportunities into momentum.»
-
-I believe the most interesting work happens when these disciplines work together.
+To me, they are connected by one thing: understanding people and making things happen.
 
 ---
 
-Let's Connect
+What I Find Interesting
 
-I'm interested in conversations about product, technology, startups, strategy, marketing, and building businesses around meaningful problems.
+My curiosity extends well beyond the work I do.
 
-""GitHub" (https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github)" (https://github.com/iHarshalDawande)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/harshal-dawande/)
+I'm drawn to subjects that help me build a better model of reality.
+
+- Artificial Intelligence — intelligence, cognition, automation, and the changing relationship between humans and machines.
+- Science & Mathematics — fundamental mechanisms, patterns, models, and the structure of things.
+- Philosophy & Logic — first principles, epistemology, reasoning, consciousness, and the limits of what we know.
+- Economics & Business — incentives, markets, capital, value creation, and the behaviour of organisations.
+- Psychology & Society — human behaviour, perception, culture, institutions, and collective decision-making.
+- History & Civilisation — how ideas, technologies, and systems shape the trajectory of societies.
+
+I enjoy connecting these fields.
+
+A question about technology can lead to a question about economics. A question about business can lead to psychology. A question about society can lead back to engineering and systems.
+
+I don't believe curiosity needs to justify itself through immediate productivity.
+
+Sometimes understanding something deeply is valuable in its own right.
 
 ---
 
-<p align="center">
-  <strong>Think in products. Understand technology. Build strategy. Drive growth.</strong>
-</p>
+My Relationship With Building
 
-<!---
-iHarshalDawande/iHarshalDawande is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I like ideas, but I don't want to live entirely inside them.
+
+I want to turn them into software, products, businesses, experiments, systems, or something tangible enough to test against reality.
+
+I believe in learning by building.
+
+I believe in questioning assumptions before committing too much to them.
+
+I believe in documenting what works, what fails, and what remains uncertain.
+
+And I believe that unfinished work can still be worth sharing when it reveals something useful.
+
+This GitHub profile is part of that process.
+
+It's not intended to be a catalogue of perfect outcomes.
+
+It's a record of exploration, execution, and the things I choose to make along the way.
+
+Open Source & The Internet as a Workshop
+
+I see the internet as more than a place to consume information or display work.
+
+It's a shared environment for learning, building, and extending ideas.
+
+I want to contribute to that environment through software, experiments, documentation, research, and reusable resources.
+
+I'm also interested in the idea that business knowledge, not just code, can be made more open and useful.
+
+Frameworks, workflows, product thinking, growth systems, and practical tools can all become things others adapt and improve.
+
+The best work doesn't always end with its original creator.
+
+Sometimes its real value begins when somebody else takes it further.
+
+---
+
+What You'll Find Here
+
+This profile will evolve alongside the things I'm working on and learning.
+
+You may find:
+
+- Software and development experiments.
+- AI and automation projects.
+- Product ideas and prototypes.
+- Technical explorations and research.
+- Design and interface experiments.
+- Business and growth frameworks.
+- Documentation, notes, and reusable resources.
+- Projects that are still taking shape.
+
+Some things will be finished.
+
+Some things will change direction.
+
+Some things may remain experiments.
+
+That's part of the point.
+
+---
+
+A Few Principles I Keep Coming Back To
+
+- Understand before optimising.
+- Question the assumptions beneath the obvious answer.
+- Think in systems, but act on specifics.
+- Build things that create actual utility.
+- Treat distribution as part of the product.
+- Learn from people, not just abstractions.
+- Prefer evidence over attachment to an idea.
+- Create leverage through technology, knowledge, and systems.
+- Keep curiosity wider than your current job.
+- Make useful things accessible to others.
+
+---
+
+Connect
+
+I'm interested in people who build, think, question, experiment, and see connections across disciplines.
+
+People who care about both the underlying mechanism and the larger consequence.
+
+People who can move between technical depth, creative thinking, and commercial reality.
+
+If you're building something interesting, exploring an unusual idea, or simply trying to understand the world a little better, I'd be glad to connect.
+
+"GitHub" (https://github.com/retxsh) · "X" (https://x.com/retxsh) · "LinkedIn" (https://www.linkedin.com/in/retxsh/)
+
+---
+
+<div align="center">Think beyond boundaries. Build beyond ideas.
+
+Still exploring. Still building. Still becoming.
+
+</div>
