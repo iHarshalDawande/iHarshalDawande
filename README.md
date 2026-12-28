@@ -52,37 +52,37 @@
       <td><a href="https://github.com/iHarshalDawande/trustdesk"><strong>trustdesk</strong></a></td>
       <td><code>ai systems</code></td>
       <td>policy-cited ai support agent with prompt-injection guardrails, rbac approval gates, idempotency, and 8/8 evals</td>
-      <td><sub>python · fastapi · sqlite fts5</sub></td>
+      <td align="center" nowrap><img src="https://cdn.simpleicons.org/python/3776AB" width="18" height="18" alt="python" title="python" /> &nbsp;<img src="https://cdn.simpleicons.org/fastapi/009688" width="18" height="18" alt="fastapi" title="fastapi" /> &nbsp;<img src="https://cdn.simpleicons.org/sqlite/0F80CC" width="18" height="18" alt="sqlite" title="sqlite fts5" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/iHarshalDawande/smart-parking-lld"><strong>smart parking lld</strong></a></td>
       <td><code>systems</code></td>
       <td>concurrency-safe multi-floor lot with two-phase fifo locking, swappable allocation strategies, and 15/15 tests</td>
-      <td><sub>typescript · node.js</sub></td>
+      <td align="center" nowrap><img src="https://cdn.simpleicons.org/typescript/3178C6" width="18" height="18" alt="typescript" title="typescript" /> &nbsp;<img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="18" height="18" alt="node.js" title="node.js" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/iHarshalDawande/taskmaster-backend"><strong>taskmaster backend</strong></a></td>
       <td><code>backend api</code></td>
       <td>collaborative task api with rotating jwt auth, rbac, rfc 6455 websockets, ai breakdowns, openapi 3.1, and 6/6 tests</td>
-      <td><sub>node.js · prisma · postgres</sub></td>
+      <td align="center" nowrap><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="18" height="18" alt="node.js" title="node.js" /> &nbsp;<img src="https://cdn.simpleicons.org/prisma/5A67D8" width="18" height="18" alt="prisma" title="prisma" /> &nbsp;<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="18" height="18" alt="postgresql" title="postgresql" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/iHarshalDawande/bookmyshow-sql-design"><strong>bookmyshow sql</strong></a></td>
       <td><code>databases</code></td>
       <td>bcnf-normalized 10-table mysql 8.0 schema with composite fk integrity and zero-filesort schedule indexing</td>
-      <td><sub>mysql 8.0 · docker</sub></td>
+      <td align="center" nowrap><img src="https://cdn.simpleicons.org/mysql/4479A1" width="18" height="18" alt="mysql" title="mysql 8.0" /> &nbsp;<img src="https://cdn.simpleicons.org/docker/2496ED" width="18" height="18" alt="docker" title="docker" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/iHarshalDawande/stripe-docs-ai-strategy"><strong>stripe docs copilot</strong></a></td>
       <td><code>ai strategy</code></td>
       <td>hybrid rag architecture, openapi ast verification, build-vs-buy matrix, and reproducible python cost model</td>
-      <td><sub>rag · python · economics</sub></td>
+      <td align="center" nowrap><img src="https://cdn.simpleicons.org/python/3776AB" width="18" height="18" alt="python" title="python" /> &nbsp;<img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" width="18" height="18" alt="openapi" title="openapi" /> &nbsp;<img src="https://cdn.simpleicons.org/stripe/635BFF" width="18" height="18" alt="stripe" title="stripe docs" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/iHarshalDawande/zepto-product-discovery"><strong>zepto print discovery</strong></a></td>
       <td><code>product</code></td>
       <td>0-to-1 discovery evaluating 10-min dark-store printing with tam/sam/som, privacy model, and 10-slide deck</td>
-      <td><sub>0-to-1 · prd · economics</sub></td>
+      <td align="center" nowrap><img src="https://cdn.simpleicons.org/figma/F24E1E" width="18" height="18" alt="product design" title="0-to-1 product" /> &nbsp;<img src="https://cdn.simpleicons.org/notion/888888" width="18" height="18" alt="prd" title="prd &amp; discovery" /></td>
     </tr>
   </tbody>
 </table>
