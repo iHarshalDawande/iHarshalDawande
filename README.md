@@ -2,7 +2,7 @@
 
 <br/>
 
-<img src="./assets/hero-header.svg" alt="harshal dawande." width="100%" />
+<img src="./assets/hero-header.svg" alt="hrshl." width="100%" />
 
 <br/><br/>
 
@@ -14,13 +14,15 @@
 
 <p>
   <sub>
+    <a href="#about">about</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="#selected-work">selected work</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="#disciplines">disciplines</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="#about">more</a>
+    <a href="#approach">approach</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="#principles">principles</a>
+    <a href="#beyond-work">beyond work</a>
   </sub>
 </p>
 
@@ -28,10 +30,13 @@
 
 </div>
 
-<p align="center">
-  <em>i like understanding how things work — technically, commercially, socially, and structurally.</em><br/>
-  <sub>how an idea becomes a product · how a product finds its market · how systems grow beyond their original intent.</sub>
-</p>
+<a id="about"></a>
+
+i work across the spaces where technology meets people and ideas meet execution — understanding how things work technically, commercially, structurally, and socially.
+
+my foundation is in electronics engineering (etrx) at ghrce nagpur, and i'm currently based in bengaluru, india. i move across software, ai systems, product thinking, design, growth, and consulting — not because i want to avoid picking a lane, but because most problems worth solving don't stay inside one.
+
+a product can fail because of its architecture, because nobody understands it, or because nobody finds it. i like working on all three.
 
 <br/>
 
@@ -95,65 +100,96 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>technology &amp; engineering</strong><br/>
-      <sub>electronics engineering (etrx), ghrce nagpur · full-stack web (svelte/sveltekit, node.js, typescript, python), databases, ai, and automation built for practical utility.</sub>
+      <strong>technology &amp; engineering</strong>
+      <br/><br/>
+      <sub>
+        • electronics engineering (etrx), ghrce nagpur<br/>
+        • full-stack web (svelte/sveltekit, node.js, typescript, python)<br/>
+        • relational schemas, apis, concurrency, and local-first tools<br/>
+        • ai systems, rag, guardrails, and evaluation harnesses
+      </sub>
     </td>
     <td width="50%" valign="top">
-      <strong>tech &amp; product consulting</strong><br/>
-      <sub>advising at <strong>acceleratorx</strong> — discovery, scoping, systems thinking, and translating technical possibilities into real business value.</sub>
+      <strong>tech &amp; product consulting</strong>
+      <br/><br/>
+      <sub>
+        • currently advising as a <strong>tech &amp; product consultant</strong> at <strong>acceleratorx</strong><br/>
+        • discovery, scoping, constraints, and decision framing<br/>
+        • translating technical capability into real business value<br/>
+        • connecting product direction with execution reality
+      </sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>product &amp; design</strong><br/>
-      <sub>problem framing, ui/ux, graphic design, and visual communication — making things understandable, usable, and coherent.</sub>
+      <strong>product &amp; design</strong>
+      <br/><br/>
+      <sub>
+        • 0-to-1 discovery, prds, unit economics, and build-vs-buy<br/>
+        • ui/ux, graphic design, and visual communication<br/>
+        • making complex systems understandable and usable<br/>
+        • prioritizing evidence over attachment to an idea
+      </sub>
     </td>
     <td width="50%" valign="top">
-      <strong>growth &amp; distribution</strong><br/>
-      <sub>positioning, acquisition, digital marketing, and go-to-market execution — treating distribution as part of the product.</sub>
+      <strong>growth &amp; distribution</strong>
+      <br/><br/>
+      <sub>
+        • positioning, acquisition, and go-to-market execution<br/>
+        • digital marketing, content, and creative direction<br/>
+        • treating distribution as part of the product<br/>
+        • building teams, communities, and repeatable workflows
+      </sub>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<a id="about"></a>
+<a id="approach"></a>
 <img src="./assets/section-more.svg" alt="more." width="100%" />
 
-<details>
-<summary><strong>background &amp; curiosity</strong></summary>
+### how i approach work
+
+- **understand before optimising** — study the people, problem, constraints, and real situation first.
+- **question assumptions** — separate what is known from what is merely repeated.
+- **think in systems, act on specifics** — connect engineering, product, design, and commercial outcomes.
+- **build to test reality** — turn ideas into prototypes, architectures, or experiments quickly.
+- **measure what matters** — prefer evidence and feedback over attachment to an idea.
+- **share openly** — make code, architecture, and product thinking reusable for others.
+
+### what you'll find here
+
+this profile is a working lab rather than a catalogue of polished outcomes:
+
+- software, backend apis, and concurrency/database designs
+- ai systems, guardrails, evaluation suites, and automation experiments
+- product discovery memos, unit economics models, and interactive decks
+- design explorations, documentation, and reusable notes
 
 <br/>
 
-<p>
-  my path hasn't been a straight line — engineering, design, student leadership, technical committees, the national service scheme, marketing, and consulting. they all connect to one thing: <strong>understanding people and making things happen.</strong>
-</p>
+<a id="beyond-work"></a>
 
-<p>
-  <sub>outside work: <code>ai</code> · <code>science &amp; math</code> · <code>philosophy &amp; logic</code> · <code>economics</code> · <code>psychology &amp; society</code> · <code>history &amp; civilisation</code></sub>
-</p>
+### beyond work
 
-</details>
+my path hasn't been a straight line — engineering, design, student leadership, technical committees, the national service scheme, marketing, and consulting. they all connect to one thing: **understanding people and making things happen.**
 
-<details id="principles">
-<summary><strong>principles i keep coming back to</strong></summary>
+i'm drawn to subjects that help build a sharper model of reality:
+
+- **ai & computation** — automation, reasoning, and how humans work alongside machines
+- **science & math** — underlying mechanisms, patterns, and systems structure
+- **philosophy & logic** — first principles, epistemology, and clear thinking
+- **economics & business** — incentives, markets, leverage, and how organisations behave
+- **psychology & society** — human behaviour, perception, and collective decisions
 
 <br/>
 
-<ul>
-  <li>understand before optimising.</li>
-  <li>question the assumptions beneath the obvious answer.</li>
-  <li>think in systems, act on specifics.</li>
-  <li>build things that create actual utility.</li>
-  <li>treat distribution as part of the product.</li>
-  <li>learn from people, not just abstractions.</li>
-  <li>prefer evidence over attachment to an idea.</li>
-  <li>create leverage through technology, knowledge, and systems.</li>
-  <li>keep curiosity wider than your current job.</li>
-  <li>make useful things accessible to others.</li>
-</ul>
+### connect
 
-</details>
+i'm always glad to talk to people who build, question, experiment, and connect ideas across disciplines.
+
+if you're working on something interesting — a product, a system, a research question, or an unusual idea — reach out on [x](https://x.com/iharshaldawande) or [linkedin](https://www.linkedin.com/in/iharshaldawande/).
 
 <br/>
 <hr/>
