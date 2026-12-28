@@ -200,8 +200,6 @@ if you're working on something interesting — a product, a system, a research q
 
 <div align="center">
   <br/>
-  <img src="./assets/hero-header.svg" alt="hrshl." width="140" />
-  <br/>
   <sub>think beyond boundaries. build beyond ideas.<br/>still exploring. still building. still becoming.</sub>
   <br/><br/>
 </div>
