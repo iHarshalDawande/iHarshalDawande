@@ -96,7 +96,7 @@
   <tr>
     <td width="50%" valign="top">
       <strong>technology &amp; engineering</strong><br/>
-      <sub>electronics engineering foundation · full-stack web (svelte/sveltekit, node.js, typescript, python), databases, ai, and automation built for practical utility.</sub>
+      <sub>electronics engineering (etrx), ghrce nagpur · full-stack web (svelte/sveltekit, node.js, typescript, python), databases, ai, and automation built for practical utility.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>tech &amp; product consulting</strong><br/>
