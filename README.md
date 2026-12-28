@@ -196,7 +196,7 @@ if you're working on something interesting — a product, a system, a research q
 
 <div align="center">
   <br/>
-  <img src="https://raw.githubusercontent.com/iHarshalDawande/trustdesk/main/assets/hrshl-mark.png" alt="hrshl." width="100" />
+  <img src="./assets/hero-header.svg" alt="hrshl." width="260" />
   <br/>
   <sub>think beyond boundaries. build beyond ideas.<br/>still exploring. still building. still becoming.</sub>
   <br/><br/>
