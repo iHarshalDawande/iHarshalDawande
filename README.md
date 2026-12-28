@@ -126,7 +126,7 @@
 <br/>
 
 <p>
-  my path hasn't been a straight line — engineering, design, student leadership, technical committees, the national service scheme, marketing, consulting, and theatre since age 13. they all connect to one thing: <strong>understanding people and making things happen.</strong>
+  my path hasn't been a straight line — engineering, design, student leadership, technical committees, the national service scheme, marketing, and consulting. they all connect to one thing: <strong>understanding people and making things happen.</strong>
 </p>
 
 <p>
