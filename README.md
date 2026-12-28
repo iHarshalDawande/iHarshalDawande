@@ -147,8 +147,6 @@ a product can fail because of its architecture, because nobody understands it, o
 <a id="approach"></a>
 <img src="./assets/section-more.svg" alt="more." width="100%" />
 
-<br/>
-
 ### how i approach work
 
 - **understand before optimising** — study the people, problem, constraints, and real situation first.
@@ -158,8 +156,6 @@ a product can fail because of its architecture, because nobody understands it, o
 - **measure what matters** — prefer evidence and feedback over attachment to an idea.
 - **share openly** — make code, architecture, and product thinking reusable for others.
 
-<br/>
-
 ### what you'll find here
 
 this profile is a working lab rather than a catalogue of polished outcomes:
@@ -168,8 +164,6 @@ this profile is a working lab rather than a catalogue of polished outcomes:
 - ai systems, guardrails, evaluation suites, and automation experiments
 - product discovery memos, unit economics models, and interactive decks
 - design explorations, documentation, and reusable notes
-
-<br/>
 
 <a id="beyond-work"></a>
 ### beyond work
@@ -184,19 +178,14 @@ i'm drawn to subjects that help build a sharper model of reality:
 - **economics & business** — incentives, markets, leverage, and how organisations behave
 - **psychology & society** — human behaviour, perception, and collective decisions
 
-<br/>
-
 ### connect
 
 i'm always glad to talk to people who build, question, experiment, and connect ideas across disciplines.
 
 if you're working on something interesting — a product, a system, a research question, or an unusual idea — reach out on [x](https://x.com/iharshaldawande) or [linkedin](https://www.linkedin.com/in/iharshaldawande/).
 
-<br/>
-<hr/>
+---
 
 <div align="center">
-  <br/>
   <sub>think beyond boundaries. build beyond ideas.<br/>still exploring. still building. still becoming.</sub>
-  <br/><br/>
 </div>
