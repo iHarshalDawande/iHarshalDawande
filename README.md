@@ -1,10 +1,6 @@
 <div align="center">
 
-<br/>
-
 <img src="./assets/hero-header.svg" alt="hrshl." width="100%" />
-
-<br/><br/>
 
 <p>
   <a href="https://github.com/iHarshalDawande"><img src="https://img.shields.io/badge/github-iharshaldawande-0a0a0a?style=flat-square&logo=github&logoColor=white" alt="github" /></a>
@@ -25,8 +21,6 @@
     <a href="#beyond-work">beyond work</a>
   </sub>
 </p>
-
-<br/>
 
 </div>
 

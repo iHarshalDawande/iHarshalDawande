@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="hrshl. — engineer by foundation. builder by instinct. consultant by practice.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 124" width="880" height="124" role="img" aria-label="hrshl. — engineer by foundation. builder by instinct. consultant by practice.">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;display=swap');
     .wordmark {
       font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-weight: 800;
-      font-size: 72px;
+      font-size: 62px;
       letter-spacing: -0.045em;
       fill: #18181b;
     }
@@ -12,14 +12,14 @@
     .tagline {
       font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-weight: 600;
-      font-size: 18px;
+      font-size: 16.5px;
       letter-spacing: -0.01em;
       fill: #27272a;
     }
     .sub {
       font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-weight: 400;
-      font-size: 13.5px;
+      font-size: 13px;
       letter-spacing: 0.01em;
       fill: #71717a;
     }
@@ -29,7 +29,7 @@
       .sub { fill: #8a8a8a; }
     }
   </style>
-  <text class="wordmark" x="440" y="76" text-anchor="middle">hrshl<tspan class="dot">.</tspan></text>
-  <text class="tagline" x="440" y="114" text-anchor="middle">engineer by foundation. builder by instinct. consultant by practice.</text>
-  <text class="sub" x="440" y="140" text-anchor="middle">moving between technology, product, design, and the people who make them matter.</text>
+  <text class="wordmark" x="440" y="56" text-anchor="middle">hrshl<tspan class="dot">.</tspan></text>
+  <text class="tagline" x="440" y="88" text-anchor="middle">engineer by foundation. builder by instinct. consultant by practice.</text>
+  <text class="sub" x="440" y="112" text-anchor="middle">moving between technology, product, design, and the people who make them matter.</text>
 </svg>
