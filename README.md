@@ -153,6 +153,8 @@ a product can fail because of its architecture, because nobody understands it, o
 <a id="approach"></a>
 <img src="./assets/section-more.svg" alt="more." width="100%" />
 
+<br/>
+
 ### how i approach work
 
 - **understand before optimising** — study the people, problem, constraints, and real situation first.
@@ -161,6 +163,8 @@ a product can fail because of its architecture, because nobody understands it, o
 - **build to test reality** — turn ideas into prototypes, architectures, or experiments quickly.
 - **measure what matters** — prefer evidence and feedback over attachment to an idea.
 - **share openly** — make code, architecture, and product thinking reusable for others.
+
+<br/>
 
 ### what you'll find here
 
@@ -174,7 +178,6 @@ this profile is a working lab rather than a catalogue of polished outcomes:
 <br/>
 
 <a id="beyond-work"></a>
-
 ### beyond work
 
 my path hasn't been a straight line — engineering, design, student leadership, technical committees, the national service scheme, marketing, and consulting. they all connect to one thing: **understanding people and making things happen.**
