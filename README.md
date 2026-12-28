@@ -97,52 +97,39 @@ a product can fail because of its architecture, because nobody understands it, o
 <a id="disciplines"></a>
 <img src="./assets/section-disciplines.svg" alt="disciplines." width="100%" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>technology &amp; engineering</strong>
-      <br/><br/>
-      <sub>
-        • electronics engineering (etrx), ghrce nagpur<br/>
-        • full-stack web (svelte/sveltekit, node.js, typescript, python)<br/>
-        • relational schemas, apis, concurrency, and local-first tools<br/>
-        • ai systems, rag, guardrails, and evaluation harnesses
-      </sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>tech &amp; product consulting</strong>
-      <br/><br/>
-      <sub>
-        • currently advising as a <strong>tech &amp; product consultant</strong> at <strong>acceleratorx</strong><br/>
-        • discovery, scoping, constraints, and decision framing<br/>
-        • translating technical capability into real business value<br/>
-        • connecting product direction with execution reality
-      </sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>product &amp; design</strong>
-      <br/><br/>
-      <sub>
-        • 0-to-1 discovery, prds, unit economics, and build-vs-buy<br/>
-        • ui/ux, graphic design, and visual communication<br/>
-        • making complex systems understandable and usable<br/>
-        • prioritizing evidence over attachment to an idea
-      </sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>growth &amp; distribution</strong>
-      <br/><br/>
-      <sub>
-        • positioning, acquisition, and go-to-market execution<br/>
-        • digital marketing, content, and creative direction<br/>
-        • treating distribution as part of the product<br/>
-        • building teams, communities, and repeatable workflows
-      </sub>
-    </td>
-  </tr>
-</table>
+#### technology & engineering
+
+- electronics engineering (etrx), ghrce nagpur
+- full-stack web — svelte/sveltekit, node.js, typescript, python
+- relational schemas, apis, concurrency, and local-first tools
+- ai systems, rag, guardrails, and evaluation harnesses
+
+<br/>
+
+#### tech & product consulting
+
+- currently advising as a **tech & product consultant** at **acceleratorx**
+- discovery, scoping, constraints, and decision framing
+- translating technical capability into real business value
+- connecting product direction with execution reality
+
+<br/>
+
+#### product & design
+
+- 0-to-1 discovery, prds, unit economics, and build-vs-buy
+- ui/ux, graphic design, and visual communication
+- making complex systems understandable and usable
+- prioritizing evidence over attachment to an idea
+
+<br/>
+
+#### growth & distribution
+
+- positioning, acquisition, and go-to-market execution
+- digital marketing, content, and creative direction
+- treating distribution as part of the product
+- building teams, communities, and repeatable workflows
 
 <br/>
 
