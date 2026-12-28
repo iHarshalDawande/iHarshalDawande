@@ -97,39 +97,56 @@ a product can fail because of its architecture, because nobody understands it, o
 <a id="disciplines"></a>
 <img src="./assets/section-disciplines.svg" alt="disciplines." width="100%" />
 
-#### technology & engineering
-
-- electronics engineering (etrx), ghrce nagpur
-- full-stack web — svelte/sveltekit, node.js, typescript, python
-- relational schemas, apis, concurrency, and local-first tools
-- ai systems, rag, guardrails, and evaluation harnesses
-
-<br/>
-
-#### tech & product consulting
-
-- currently advising as a **tech & product consultant** at **acceleratorx**
-- discovery, scoping, constraints, and decision framing
-- translating technical capability into real business value
-- connecting product direction with execution reality
-
-<br/>
-
-#### product & design
-
-- 0-to-1 discovery, prds, unit economics, and build-vs-buy
-- ui/ux, graphic design, and visual communication
-- making complex systems understandable and usable
-- prioritizing evidence over attachment to an idea
-
-<br/>
-
-#### growth & distribution
-
-- positioning, acquisition, and go-to-market execution
-- digital marketing, content, and creative direction
-- treating distribution as part of the product
-- building teams, communities, and repeatable workflows
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <br/>
+      <h4>&nbsp;technology &amp; engineering</h4>
+      <ul>
+        <li>electronics engineering (etrx), ghrce nagpur</li>
+        <li>full-stack web — svelte/sveltekit, node.js, typescript, python</li>
+        <li>relational schemas, apis, concurrency, and local-first tools</li>
+        <li>ai systems, rag, guardrails, and evaluation harnesses</li>
+      </ul>
+      <br/>
+    </td>
+    <td width="50%" valign="top">
+      <br/>
+      <h4>&nbsp;tech &amp; product consulting</h4>
+      <ul>
+        <li>advising as a <strong>tech &amp; product consultant</strong> at <strong>acceleratorx</strong></li>
+        <li>discovery, scoping, constraints, and decision framing</li>
+        <li>translating technical capability into real business value</li>
+        <li>connecting product direction with execution reality</li>
+      </ul>
+      <br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br/>
+      <h4>&nbsp;product &amp; design</h4>
+      <ul>
+        <li>0-to-1 discovery, prds, unit economics, and build-vs-buy</li>
+        <li>ui/ux, graphic design, and visual communication</li>
+        <li>making complex systems understandable and usable</li>
+        <li>prioritizing evidence over attachment to an idea</li>
+      </ul>
+      <br/>
+    </td>
+    <td width="50%" valign="top">
+      <br/>
+      <h4>&nbsp;growth &amp; distribution</h4>
+      <ul>
+        <li>positioning, acquisition, and go-to-market execution</li>
+        <li>digital marketing, content, and creative direction</li>
+        <li>treating distribution as part of the product</li>
+        <li>building teams, communities, and repeatable workflows</li>
+      </ul>
+      <br/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
